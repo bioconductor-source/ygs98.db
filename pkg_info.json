@@ -1,0 +1,8 @@
+{
+  "filename": "ygs98.db_3.13.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "ygs98.db",
+  "source_ver": "src/contrib/ygs98.db_3.13.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/ygs98.db_3.13.0.tar.gz",
+  "version": "3.13.0"
+}
